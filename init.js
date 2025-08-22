@@ -19,19 +19,31 @@ let allChats = [
   {
     from: "Shivansh",
     to: "Vidushi",
-    msg: "I love you",
+    msg: "Padhai pe dhyan de",
     created_at: new Date(),
   },
   {
-    from: "Smitha",
+    from: "John",
     to: "Shivansh",
-    msg: "Welcome to Smartsheet",
+    msg: "Welcome to Club",
     created_at: new Date(),
   },
   {
-    from: "Smitha",
+    from: "Joe",
     to: "Shivansh",
-    msg: "Salary offered to you is 15lpa",
+    msg: "Hi whats up",
+    created_at: new Date(),
+  },
+  {
+    from: "Joe",
+    to: "John",
+    msg: "Hello how was ur day",
+    created_at: new Date(),
+  },
+  {
+    from: "JohnWick",
+    to: "Raj",
+    msg: "Hello status update on work",
     created_at: new Date(),
   },
 ];
